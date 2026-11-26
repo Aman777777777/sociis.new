@@ -1,0 +1,25 @@
+.club64-page{min-height:100vh;background:#102e2a;color:#f4f0e4;font:16px/1.65 "Institution Sans",Inter,Arial,sans-serif}
+.club64-page *{box-sizing:border-box}
+.club64-page a{color:inherit;text-underline-offset:.24em}
+.club64-header,.club64-footer{width:min(1180px,calc(100% - 10%));margin:auto;display:flex;align-items:center;justify-content:space-between;gap:22px;padding-block:22px}
+.club64-header{border-bottom:1px solid #f3f1e83f}
+.club64-header>a{display:block;flex:0 0 auto}
+.club64-header img{display:block;width:min(150px,36vw);filter:brightness(0) invert(1)}
+.club64-header nav{display:flex;flex-wrap:wrap;gap:12px 24px;font-size:13px}
+.club64-cover{display:grid;place-items:center;min-height:min(760px,calc(100svh - 75px));padding:clamp(26px,6vw,72px) 5%;background:radial-gradient(ellipse at center,#244238 0%,#102e2a 70%)}
+.club64-cover img{display:block;width:min(420px,76vw);max-height:76svh;object-fit:contain;box-shadow:0 28px 90px #07161270}
+.club64-intro{padding:clamp(56px,9vw,112px) 24px;text-align:center}
+.club64-kicker{margin:0 0 12px;font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:#d4e798}
+.club64-intro h2,.club64-details h2{margin:0;font-size:clamp(38px,6vw,74px);font-weight:400;line-height:1.05;letter-spacing:-.05em}
+.club64-intro>p:not(.club64-kicker){max-width:650px;margin:22px auto 0;color:#e2e6d9}
+.club64-cta{display:inline-flex;align-items:center;gap:24px;margin-top:27px;padding:13px 20px;border-radius:99px;background:#d4e798;color:#102e2a!important;text-decoration:none;font-size:14px;font-weight:600}
+.club64-details{padding:clamp(48px,8vw,96px) 0;background:#f3f1e8;color:#193a33}
+.club64-wrap{width:min(1180px,calc(100% - 10%));margin:auto}
+.club64-details .club64-kicker{color:#536c47}
+.club64-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:42px}
+.club64-grid article{border-top:1px solid #193a3350;padding-top:16px}
+.club64-grid h3{margin:0 0 10px;font-size:22px;font-weight:500;line-height:1.2}
+.club64-grid p{margin:0;font-size:14px;line-height:1.65}
+.club64-footer{border-top:1px solid #f3f1e83f;font-size:13px}
+.club64-page .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:700px){.club64-header,.club64-footer{align-items:flex-start}.club64-header{flex-direction:column}.club64-grid{grid-template-columns:1fr;gap:22px}.club64-cover{min-height:72svh}.club64-cover img{width:min(390px,80vw);max-height:65svh}.club64-footer{flex-direction:column;gap:8px}}
