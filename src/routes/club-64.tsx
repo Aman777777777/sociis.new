@@ -1,6 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
 
 const SITE_URL = "https://the300.sociisgroup.com/club-64";
+const INVITATION_SIGNUP_URL =
+  "https://webforms.pipedrive.com/f/6iEA8PbvvDewZc4Vtm20L6NFz3xhnG4RSBORuI2QqnwdPQGUCC4GNSBrJF1KZcbB0n";
 const DESCRIPTION =
   "Club 64 is a private SociisGroup membership bringing together people from business, culture, hospitality and civil society.";
 
@@ -47,6 +49,25 @@ function Club64() {
             fetchPriority="high"
           />
           <h1 id="club64-title" className="sr-only">Club 64 for Humanity</h1>
+        </section>
+
+        <section className="club64-invitations" aria-labelledby="club64-invitations-title">
+          <div>
+            <p className="club64-kicker">Stay in touch</p>
+            <h2 id="club64-invitations-title">Future invitations</h2>
+            <p>
+              Sign up to hear about future Club 64 invitations. This is optional and separate from
+              membership; you can still get in touch with me directly to arrange a conversation.
+            </p>
+            <a
+              className="club64-invitations-link"
+              href={INVITATION_SIGNUP_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Sign up for future invitations <span aria-hidden="true">↗</span>
+            </a>
+          </div>
         </section>
 
         <section className="club64-intro">
